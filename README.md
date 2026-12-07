@@ -7,9 +7,9 @@ I'm a university student in Japan.
 I'm currently learning how to make web sites.
 
 #### Language (learning)
-- html / css
+- HTML / CSS
 - JavaScript
-- python
+- Python
 - C
 
 #### OS
