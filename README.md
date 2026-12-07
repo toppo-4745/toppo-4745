@@ -1,17 +1,15 @@
 ## Hi there 👋
 
-### Profile 🎵
----
-#### Who are you?
+#### Who are you? 🫵
 I'm a university student in Japan.
 I'm currently learning how to make web sites.
 
-#### Language (learning)
+#### Language (learning) 🔨
 - HTML / CSS
 - JavaScript
 - Python
 - C
 
-#### OS
+#### OS 💻
 - Windows
 - Linux (Ubuntu)
